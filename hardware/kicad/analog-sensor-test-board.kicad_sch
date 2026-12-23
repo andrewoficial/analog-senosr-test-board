@@ -59,7 +59,7 @@
 						(hide yes)
 					)
 				)
-				(symbol "ESP32_30Pin_0_1"
+				(symbol "ESP32_30Pin:ESP32_30Pin_0_1"
 					(rectangle
 						(start -24.13 11.43)
 						(end 24.13 -11.43)
@@ -343,7 +343,7 @@
 						)
 					)
 				)
-				(symbol "ESP32_30Pin_1_1"
+				(symbol "ESP32_30Pin:ESP32_30Pin_1_1"
 					(pin power_out line
 						(at 17.78 -13.97 90)
 						(length 2.54)
@@ -1904,3 +1904,4 @@
 	)
 	(embedded_fonts no)
 )
+
