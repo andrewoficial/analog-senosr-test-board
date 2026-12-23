@@ -1,0 +1,46 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# KiCad
+# Backup and autosave
+*-backups/
+*_autosave-*
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.bak
+*.tmp
+~*.lck
+\#auto_saved_files\#
+# Local cache
+fp-info-cache
+*.kicad_pcb-bak
+
+# Firmware (PlatformIO / ESP-IDF / Arduino)
+.pio/
+.pioenvs/
+.piolibdeps/
+.cmake/
+build/
+sdkconfig
+sdkconfig.old
+sdkconfig.defaults.local
+*.bin
+*.elf
+*.map
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Logs
+*.log
